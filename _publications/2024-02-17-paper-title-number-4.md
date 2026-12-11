@@ -1,5 +1,5 @@
 ---
-title: Data Center Agglomeration and Power Infrastructure Capacity in the United States
+title: "Data Center Agglomeration and Power Infrastructure Capacity in the United States"
 collection: publications
 category: conferences
 permalink: /publication/2026-11-03-paper-Data Center Agglomeration and Power Infrastructure Capacity in the United States
