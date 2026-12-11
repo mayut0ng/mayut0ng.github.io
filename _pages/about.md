@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-| ![Project 1](/images/Fig.14.png) | ![Project 2](/images/22.png) | ![Project 3](/images/4.png) |
+| ![Project 1](/images/Fig.14.png) | ![Project 2](/images/Fig.2.png) | ![Project 3](/images/4.png) |
 |:---:|:---:|:---:|
-| *Papers* | *Work experience* | *Field research* |
-| ![Project 4](/images/Fig.1.png) | ![Project 5](/images/Fig.2.png) | ![Project 6](/images/3.png) |
+| *Papers* | *London project* | *Field research* |
+| ![Project 4](/images/Fig.1.png) | ![Project 5](/images/22.png) | ![Project 6](/images/3.png) |
 |:---:|:---:|:---:|
-| *Conference* | *London project* | *More* |
+| *Conference* | *Work experience* | *More* |
 
 I am a graduate student in University College London focusing on Digital Infrastructure. I expect to work for PhD in 27Fall.
 
