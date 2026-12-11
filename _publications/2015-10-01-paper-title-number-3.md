@@ -3,10 +3,10 @@ title: "Environmental, social and economic justice of data centers on urban sust
 collection: publications
 category: manuscripts
 permalink: /publication/2026-10-19-paper-Environmental, social and economic justice of data centers on urban sustainability
-excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
+excerpt: 'This paper is about the impact of different types of data centers on environment society and economy in Los Angeles.'
 date: 2026-10-19
 venue: 'Research Square'
-slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
+slidesurl: 'https://doi.org/10.21203/rs.3.rs-10365556/v1'
 paperurl: 'https://doi.org/10.21203/rs.3.rs-10365556/v1'
 citation: 'Yutong Ma, Jiaman Du. Environmental, social and economic justice of data centers on urban sustainability, 19 October 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-10365556/v1]'
 ---
