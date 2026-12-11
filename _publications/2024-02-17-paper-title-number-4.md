@@ -2,7 +2,7 @@
 title: "Data Center Agglomeration and Power Infrastructure Capacity in the United States"
 collection: publications
 category: conferences
-permalink: /publication/2024-02-17-paper-title-number-4
+permalink: /publication/2026-11-03-paper-Data Center Agglomeration and Power Infrastructure Capacity in the United States
 excerpt: 'This paper is about fixing template issue #693.'
 date: 2026-11-03
 venue: 'ACM Urban'AI 26'
