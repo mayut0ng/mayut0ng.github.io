@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-11-03-paper-Data Center Agglomeration and Power Infrastructure Capacity in the United States
 excerpt: 'This paper is about fixing template issue #693.'
 date: 2026-11-03
-venue: 'ACM Urban'AI26'
+venue: ACM Urban'AI26
 paperurl: 'https://doi.org/10.48550/arXiv.2611.06737'
 citation: 'Yutong Ma. (2026). Data Center Agglomeration and Power Infrastructure Capacity in the United States. The 4th ACM SIGSPATIAL International Workshop on Advances in Urban-AI (Urban-AI’26). ACM, Riverside, CA, USA, 9 pages. doi: 10.48550/arXiv.2611.06737'
 ---
