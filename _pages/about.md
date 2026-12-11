@@ -12,7 +12,7 @@ redirect_from:
 | *Papers* | *Work experience* | *More* |
 
 
-I am a graduate student in University College London majoring Urban Economic Development. I expect to study for PhD in 27Fall.
+I am a graduate student in University College London focusing on Digital Infrastructure. I expect to work for PhD in 27Fall.
 
 ---
 
