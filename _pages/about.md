@@ -9,8 +9,10 @@ redirect_from:
 
 | ![Project 1](/images/Fig.14.png) | ![Project 2](/images/22.png) | ![Project 3](/images/3.png) |
 |:---:|:---:|:---:|
-| *Papers* | *Work experience* | *More* |
-
+| *Papers* | *Work experience* | *Worktrip* |
+| ![Project 4](/images/Fig.1.png) | ![Project 5](/images/2.png) | ![Project 6](/images/4.png) |
+|:---:|:---:|:---:|
+| *Conference* | *London_Project* | *More* |
 
 I am a graduate student in University College London focusing on Digital Infrastructure. I expect to work for PhD in 27Fall.
 
